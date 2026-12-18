@@ -1,0 +1,12 @@
+{
+  "name": "arena-zero",
+  "version": "0.1.0",
+  "private": true,
+  "description": "FPS 3D multiplayer simples com salas privadas",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Arena Zero</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="menu" class="panel">
+    <h1>ARENA ZERO</h1>
+    <p>FPS multiplayer • versão de desenvolvimento</p>
+    <input id="name" maxlength="16" placeholder="Seu nome" value="Jogador">
+    <button id="create">Criar sala</button>
+    <div class="join-row">
+      <input id="roomCode" maxlength="5" placeholder="CÓDIGO">
+      <button id="join">Entrar</button>
+    </div>
+    <div id="status">Crie uma sala ou entre usando um código.</div>
+  </div>
+
+  <div id="hud" hidden>
+    <div class="topbar">
+      <span>SALA: <b id="codeLabel">-----</b></span>
+      <span id="playerCount">1/4 jogadores</span>
+      <button id="copy">Copiar código</button>
+    </div>
+    <div id="crosshair">+</div>
+    <div id="help">WASD: mover • mouse: olhar • toque: controles na tela</div>
+    <div id="touchControls">
+      <div id="stick">MOVER</div>
+      <button id="lookLeft">◀</button><button id="lookRight">▶</button>
+    </div>
+  </div>
+  <div id="toast"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
